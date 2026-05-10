@@ -1,8 +1,6 @@
 # HowToLearnReact
 
-This is a great question. The 80/20 rule (Pareto Principle) applies perfectly here. You don't need to be a JavaScript master to start React, but you need a solid, focused foundation.
 
-Here is the **core 20% of JavaScript** that will unlock **80% of React development**.
 
 ## The Essential 20% for React
 
